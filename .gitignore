@@ -1,0 +1,4 @@
+student-webapp.tar
+*.tar
+*.log
+__pycache__/
