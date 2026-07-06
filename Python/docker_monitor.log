@@ -1,0 +1,29 @@
+
+==================================================
+2026-07-06 02:30:12.692159
+
+DOCKER MONITOR REPORT
+
+--- CONTAINERS ---
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                    NAMES
+005d8cff7f86        redis:alpine        "docker-entrypoint.s…"   3 minutes ago       Up 3 minutes        0.0.0.0:6379->6379/tcp   redis
+5c8369a6df32        nginx:latest        "/docker-entrypoint.…"   3 minutes ago       Up 3 minutes        80/tcp                   finalproject_nginx_2
+5239006900cf        python:3.10-slim    "tail -f /dev/null"      3 minutes ago       Up 3 minutes                                 python
+9172cdda2b2a        nginx:latest        "/docker-entrypoint.…"   3 minutes ago       Up 3 minutes        80/tcp                   finalproject_nginx_3
+99b872c100f2        nginx:latest        "/docker-entrypoint.…"   3 minutes ago       Up 3 minutes        80/tcp                   finalproject_nginx_1
+
+--- IMAGES ---
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+student-webapp      latest              7660cf97f5cf        24 minutes ago      161MB
+student-webapp      v1                  7660cf97f5cf        24 minutes ago      161MB
+sampleapp           latest              39411441fbcf        7 days ago          128MB
+python              3.11                da5a96b48c08        11 days ago         1.1GB
+python              latest              0711502b4632        11 days ago         1.12GB
+python              3.10-slim           bef522938ef0        12 days ago         122MB
+python              3.11-slim           b7486dbe03b3        12 days ago         124MB
+python              3.12-slim           9cbfea842643        12 days ago         119MB
+nginx               latest              9f33606b3685        12 days ago         161MB
+redis               alpine              55563f45704d        13 days ago         114MB
+jenkins/jenkins     lts                 17b4e9282fea        3 weeks ago         490MB
+python              3.8-slim-buster     addd6962740a        3 years ago         118MB
+

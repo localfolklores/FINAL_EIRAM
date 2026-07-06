@@ -1,0 +1,10 @@
+]0;devasc@labvm: ~/FinalProject[01;32mdevasc@labvm[00m:[01;34m~/FinalProject[00m$ set -x
+]0;devasc@labvm: ~/FinalProject[01;32mdevasc@labvm[00m:[01;34m~/FinalProject[00m$ system_setup.sh
++ system_setup.sh
++ '[' -x /usr/lib/command-not-found ']'
++ /usr/lib/command-not-found -- system_setup.sh
+system_setup.sh: command not found
++ return 127
+]0;devasc@labvm: ~/FinalProject[01;32mdevasc@labvm[00m:[01;34m~/FinalProject[00m$ exit
++ exit
+exit

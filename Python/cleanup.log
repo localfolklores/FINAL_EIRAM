@@ -1,0 +1,39 @@
+
+==================================================
+2026-07-06 02:31:04.054624
+
+CLEANUP REPORT
+
+BEFORE:
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+student-webapp      latest              7660cf97f5cf        25 minutes ago      161MB
+student-webapp      v1                  7660cf97f5cf        25 minutes ago      161MB
+sampleapp           latest              39411441fbcf        7 days ago          128MB
+python              3.11                da5a96b48c08        11 days ago         1.1GB
+python              latest              0711502b4632        11 days ago         1.12GB
+python              3.10-slim           bef522938ef0        12 days ago         122MB
+python              3.11-slim           b7486dbe03b3        12 days ago         124MB
+python              3.12-slim           9cbfea842643        12 days ago         119MB
+nginx               latest              9f33606b3685        12 days ago         161MB
+redis               alpine              55563f45704d        13 days ago         114MB
+jenkins/jenkins     lts                 17b4e9282fea        3 weeks ago         490MB
+python              3.8-slim-buster     addd6962740a        3 years ago         118MB
+
+PRUNE RESULT:
+Total reclaimed space: 0B
+
+AFTER:
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+student-webapp      latest              7660cf97f5cf        25 minutes ago      161MB
+student-webapp      v1                  7660cf97f5cf        25 minutes ago      161MB
+sampleapp           latest              39411441fbcf        7 days ago          128MB
+python              3.11                da5a96b48c08        11 days ago         1.1GB
+python              latest              0711502b4632        11 days ago         1.12GB
+python              3.10-slim           bef522938ef0        12 days ago         122MB
+python              3.11-slim           b7486dbe03b3        12 days ago         124MB
+python              3.12-slim           9cbfea842643        12 days ago         119MB
+nginx               latest              9f33606b3685        12 days ago         161MB
+redis               alpine              55563f45704d        13 days ago         114MB
+jenkins/jenkins     lts                 17b4e9282fea        3 weeks ago         490MB
+python              3.8-slim-buster     addd6962740a        3 years ago         118MB
+
